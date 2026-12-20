@@ -12,6 +12,6 @@
 
 ## 开源与免责
 
-项目基于 GPL-3.0 协议开源，源码：https://github.com/x0wlx/VivoRecentsClean
+项目主要基于 GPL-3.0 协议开源，同时提供 MITNC-1.0（MIT + NO CLAUDE）作为备选协议，双协议二选一（GPL-3.0 OR MITNC-1.0）。源码：https://github.com/x0wlx/VivoRecentsClean
 
 本模块与 vivo / iQOO / OriginOS（橘子系统）官方无关，请自行承担使用风险。
